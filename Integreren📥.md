@@ -1,3 +1,3 @@
-Integreren
+# Integreren
 
-Bij het integreren heb ik de stukjes nieuwe code naar github gepusht en online gezet. 
+Bij het integreren heb ik alle aanpassingen naar github gepusht en online gezet. 
