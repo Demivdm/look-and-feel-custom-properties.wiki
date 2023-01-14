@@ -1,0 +1,3 @@
+Analyseren
+
+Tijdens de analyseerfase heb ik de instructies van de deeltaak doorgelezen. Hierbij waren een aantal bronnen aanwezig. Ik ben begonnen met de bronnen doorlezen zodat ik de media queries beter kon begrijpen. Vervolgens ben ik door mijn code heen gegaan om te kijken waar ik bijvoorbeeld kleuren of groottes veel herhaal. Verder heb ik de breakpoint van mijn website gezocht zodat ik wist op welk punt ik een media query moest plaatsen.
